@@ -1,15 +1,17 @@
 ---
-description: Generar archivos para hosting (Build)
+description: Instalar dependencias, verificar tipos y compilar Next.js
 ---
 
-Este workflow prepara tu sitio para ser subido a internet.
+Este workflow verifica y compila la aplicación Next.js de DrPhone Technology.
 
 1. Instalar dependencias necesarias
 // turbo
 2. npm install
 
-3. Generar la carpeta de producción (dist)
+3. Verificar tipos y lint
 // turbo
-4. npm run build
+4. npm run typecheck && npm run lint
 
-5. ¡Listo! Ahora puedes tomar el contenido de la carpeta `dist` y subirlo a tu hosting. Consulta `GUIA_DESPLIEGUE.md` para más información.
+5. Compilar proyecto Next.js
+// turbo
+6. npm run build
